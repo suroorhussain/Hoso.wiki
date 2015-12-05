@@ -1,6 +1,6 @@
 |Layer|Terms|Responsibilities|API|
 |-----+-----+----------------+---|
 |User Interface|Buttons, Links, Forms|Provides interaction with the user| |
-|Registration|username, password, email|Registration of a new user|register()|
-|Login|username, password|Allows an existing user to login|login()|
-|Channel & Broadcast|channels, authentication, selected channels, message|Handles channel management and broadcasting to selected channels|getchannels(),one class for each channel, setmessage(), set_selected_list()|
+|Registration & login|username, password, email|allows a user to register or login|register(), login()|
+|User control|user_channels, message, selected channels|Handles the data and actions of a particular user|a "user" class,|
+|Channel & Broadcast|channels, authentication,Broadcast|Handles channel management and broadcasting to selected channels|getchannels(),one class for each channel|
