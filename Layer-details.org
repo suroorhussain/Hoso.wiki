@@ -3,5 +3,4 @@
 |User Interface|Buttons, Links, Forms|Provides interaction with the user| |
 |Registration|username, password, email|Registration of a new user|register()|
 |Login|username, password|Allows an existing user to login|login()|
-|Channel manager|channels, authentication, user channel list, selected channels|Handles everything related to channels|getchannels(), get_user_channels(), add_user_channel(), delete_user_channel()|
-|Broadcast|channel, message|Broadcasts the message to all the selected channels|broadcast()| 
+|Channel & Broadcast|channels, authentication, selected channels, message|Handles channel management and broadcasting to selected channels|getchannels(),one class for each channel, setmessage(), set_selected_list()|
