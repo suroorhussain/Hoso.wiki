@@ -1,8 +1,8 @@
 ------------
 ## Layer 1: User Interface
 --------------
-## Layer 2: Login        || Register
+## Layer 2: Login & Register
 ---------------------
-## Layer 3: Channel Manager
+## Layer 3: User Control
 -----------
-## Layer 4:  Broadcast
+## Layer 4: Channels & Broadcast
