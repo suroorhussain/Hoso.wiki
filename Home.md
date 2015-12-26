@@ -5,3 +5,5 @@ Welcome to the Hoso wiki!
 1.[Layer Architecture](https://github.com/suroorhussain/Hoso/wiki/Layer-Architecture)
 
 2.[Layer Details](https://github.com/suroorhussain/Hoso/wiki/Layer-details)
+
+3.[Channel guidelines](https://github.com/suroorhussain/Hoso/wiki/Guidelines-for-the-channels-layer)
