@@ -7,3 +7,5 @@ Welcome to the Hoso wiki!
 2.[Layer Details](https://github.com/suroorhussain/Hoso/wiki/Layer-details)
 
 3.[Channel guidelines](https://github.com/suroorhussain/Hoso/wiki/Guidelines-for-the-channels-layer)
+
+4.[User Control](https://github.com/suroorhussain/Hoso/wiki/User-Control)
