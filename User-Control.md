@@ -1,8 +1,8 @@
 # Overview
   The user control layer contains the implementation for all the actions that is done by a user. To do this, a 'User' class is provided.
-  The user data is stored as a file named after the user's username. an extension is omitted because we are storing the user data as a
-  dictionary.
-  user_data = {
+  The user data is stored as a file named after the user's username. an extension is omitted because we are storing the user data as a dictionary.
+  
+user_data = {
 		'username':username of the user,
 		'password':the user's password,
 		'registered_channels':The channels previously added by the user,
