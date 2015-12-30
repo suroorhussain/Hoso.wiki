@@ -19,7 +19,7 @@ The user class has thew following methods:
 + remove_channel(channel_name): removes 'channel_name' channel from registered_channels
 + select_channel(channel_name):adds the channel 'channel_name' to selected channels list. If channel_name is not present in registered_channels, then add_channel(channel_name) is called first.
 + send(message, selected_channels): Posts 'message' to the channels specified in 'selected_channels'
-+ logout(): Writes the user data to file and closes it.
++ save_user_data(): Writes the user data to file and closes it.
 
 # add_user(username,password)
   Adds a user file to the system.
