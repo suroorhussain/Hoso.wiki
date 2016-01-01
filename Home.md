@@ -9,3 +9,5 @@ Welcome to the Hoso wiki!
 3.[Channel guidelines](https://github.com/suroorhussain/Hoso/wiki/Guidelines-for-the-channels-layer)
 
 4.[User Control](https://github.com/suroorhussain/Hoso/wiki/User-Control)
+
+5.[Application Control](https://github.com/suroorhussain/Hoso/wiki/Application-Control)
