@@ -21,3 +21,12 @@
 * takes a list of channels and a user object as input
 * adds the channels in the input to the selected_channels list(this list is passed as a parameter to User.send_message)
 * should check whether each channel in the input is present in the registered_channels of the user, if not add_channel should be called.
+
+## view_selected_channels
+
+* return the selected_channels list
+
+## deselect
+
+* takes a channel name as input
+* removes a channel from selected_channels list
